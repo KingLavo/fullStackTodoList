@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import "tailwindcss"; 
+ /* 
+ darkblue color: #0b275a
+  */ 
+@theme{
+    --font-primary: 2rem;
+}
+body{
+    background: rgb(159, 182, 226);
+    background-color: #121F39;
+    background-color: #E5E5DF;
+    background-color: #17110D;
+    background-color: rgba(250, 250, 250, 0.54);
+    color: white;
+    /* font-weight: 200; */
+    font-family: verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+    font-family: "Inter";
+    color: #0b275a;
+}
+.del button {
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+    background: #f1f1f1;
+    padding: 6px;
+    border-radius: 50%;
+    color: red;
+    transition: .8s;
+  }
+
+  .del button:hover{
+    background-color: red;
+    color: #f1f1f1; 
+    transform: skew(1);
+  } 
+  
+  input[type="checkbox"]{ 
+    width: 18px;
+    height: 18px;
+    /* border-color: gray; */
+    outline: 1px solid gray; 
+    border-radius: 50%;
+    position: relative;
+    appearance: none;  
+    cursor: pointer; 
+    padding: .3rem; 
+}
+input[type="checkbox"]::before{
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;   
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%); 
+    display: grid;
+    place-content: center;
+}
+input[type="checkbox"]:checked::before{
+    --check-background: linear-gradient(to right, hsl(192, 100%, 67%), hsl(280, 87%, 65%));
+    background: var(--check-background);
+    content: "\f00c"; 
+    font-family: 'fontAwesome';
+    color: white; 
+    font-weight: bolder;
+    font-size: 1rem; 
+    padding: .9rem; 
+} 
+ 
